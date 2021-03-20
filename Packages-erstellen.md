@@ -1,8 +1,8 @@
 # Packages erstellen
 
-In der Beschreibung auf [Creating a standalone swift package with Xcode findet sich folgende Beispieldatei:
+In der Beschreibung auf [Creating a standalone swift package with Xcode](https://developer.apple.com/documentation/xcode/creating_a_standalone_swift_package_with_xcode) findet sich folgende Beispieldatei:
 
-(https://developer.apple.com/documentation/xcode/creating_a_standalone_swift_package_with_xcode)
+
 
 ```swift
 // swift-tools-version:5.3
