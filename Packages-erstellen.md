@@ -50,5 +50,4 @@ let package = Package(
 )
 ```
 
-* Unter `platforms` sollte die Mindestvoraussetzung eingetragen werden.
-* Unter `products` / `targets` muss das Programm eingetragen werden, das das Package benutzen möchte.
+* Unter `platforms` sollten die Mindestvoraussetzungen eingetragen werden.
